@@ -4,7 +4,8 @@ int main(void)
 {
     int input;
     scanf("%d", &input);
-    if (0 /* TODO: ここに条件式を書く */)
+
+    if (10 <= input && input < 15 && input != 12)
     {
         printf("OK");
     }
@@ -12,5 +13,6 @@ int main(void)
     {
         printf("NG");
     }
+
     return 0;
 }
